@@ -1,0 +1,41 @@
+#Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+#Entornos virtuales
+venv/
+.env/
+env/
+
+#Variables de entorno
+.env
+
+#VS Code
+.vscode/
+
+#Base de datos SQLite
+*.db
+*.sqlite3
+
+#Logs
+*.log
+
+#Archivos del sistema
+.DS_Store
+Thumbs.db
+
+#Testing / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+#Build / dist
+build/
+dist/
+*.egg-info/
+
+#Archivos temporales
+*.tmp
+*.bak
